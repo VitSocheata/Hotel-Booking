@@ -14,7 +14,6 @@ window.onload = function () {
         data += `<td>Floor ${f} : </td>`;
 
         for(let r = 1 ; r<= rooms ; r++){
-            // data += `<td> null </td>`;
             data += `<td style="background-color: #2ecc71; color: white;"> Room ${r} </td>`;
         }
         data += `</tr>`;

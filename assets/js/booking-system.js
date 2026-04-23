@@ -34,6 +34,7 @@ const checkIn = (event) => {
     cell.innerText = guestName;
     cell.style.backgroundColor = "#cc2e2e";
     cell.style.fontWeight = "bold";
+
     alert("CheckIn Successfully!");
 
     guestInput.value = "";
@@ -44,13 +45,12 @@ const checkIn = (event) => {
 
 const checkOut = (event) => {
     event.preventDefault();
+
     let floorInput = document.getElementById('floor-number-out');
-    let roomInput = document.getElementById('room-number-out')
+    let roomInput = document.getElementById('room-number-out');
 
     let floorNum = parseInt(floorInput.value);
     let roomNum = parseInt(roomInput.value);
-
-    console.log(floorNum);
 
     if (!floorNum || !roomNum) {
         alert('Please enter both floor and room numbers!');
