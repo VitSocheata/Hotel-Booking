@@ -29,8 +29,12 @@ const checkIn = (event) => {
         alert(`Room ${roomNum} is not found`);
         return;
     }
-
-
+    
+    if (cell.style.backgroundColor === "rgb(204, 46, 46)" ) {
+        alert(`Warnig: Room${roomNum} on Floor ${floorNum} is already occupied!`);
+        return; 
+    }
+    
     cell.innerText = guestName;
     cell.style.backgroundColor = "#cc2e2e";
     cell.style.fontWeight = "bold";
